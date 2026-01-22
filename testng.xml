@@ -1,0 +1,9 @@
+<suite name="Automation Suite">
+
+    <test name="LoginTest">
+        <classes>
+            <class name="com.automation.tests.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>
